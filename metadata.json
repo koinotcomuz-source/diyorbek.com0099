@@ -1,0 +1,6 @@
+{
+  "name": "Koinot Akademiyasi",
+  "description": "Sun'iy intellekt asosidagi interaktiv astronomiya ustozi, fizika simulyatorlari va kosmik observatoriya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
